@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Learn more about my background, experience, and journey as a web developer">
+    <meta name="keywords" content="about, experience, education, skills, web developer">
+    <title>About Me - Your Name Portfolio</title>
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/animations.css">
+    
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header with Navigation -->
+    <header class="header" id="header">
+        <nav class="nav container">
+            <div class="nav__logo">
+                <a href="index.html" class="nav__logo-link">
+                    <i class="fas fa-code"></i>
+                    <span>YourName</span>
+                </a>
+            </div>
+            
+            <div class="nav__menu" id="nav-menu">
+                <ul class="nav__list">
+                    <li class="nav__item">
+                        <a href="index.html" class="nav__link">
+                            <i class="fas fa-home nav__icon"></i>
+                            <span>Home</span>
+                        </a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="about.html" class="nav__link active">
+                            <i class="fas fa-user nav__icon"></i>
+                            <span>About</span>
+                        </a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="projects.html" class="nav__link">
+                            <i class="fas fa-briefcase nav__icon"></i>
+                            <span>Projects</span>
+                        </a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="contact.html" class="nav__link">
+                            <i class="fas fa-envelope nav__icon"></i>
+                            <span>Contact</span>
+                        </a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="blog.html" class="nav__link">
+                            <i class="fas fa-blog nav__icon"></i>
+                            <span>Blog</span>
+                        </a>
+                    </li>
+                </ul>
+                
+                <div class="nav__close" id="nav-close">
+                    <i class="fas fa-times"></i>
+                </div>
+            </div>
+            
+            <div class="nav__toggle" id="nav-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+            
+            <div class="nav__theme" id="theme-toggle">
+                <i class="fas fa-moon"></i>
+            </div>
+        </nav>
+    </header>
+
+    <main class="main">
+        <!-- About Hero Section -->
+        <section class="about-hero section">
+            <div class="about-hero__container container">
+                <div class="about-hero__content">
+                    <h1 class="section__title">About Me</h1>
+                    <span class="section__subtitle">My story and journey</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Info Section -->
+        <section class="about section" id="about">
+            <div class="about__container container grid">
+                <img src="images/about/about-img.jpg" alt="About me" class="about__img">
+
+                <div class="about__data">
+                    <p class="about__description">
+                        I'm a passionate web developer with a love for creating beautiful, 
+                        functional, and user-friendly websites. With a background in computer 
+                        science and several years of experience in frontend development, 
+                        I enjoy turning complex problems into simple, beautiful designs.
+                    </p>
+
+                    <div class="about__info">
+                        <div>
+                            <span class="about__info-title">3+</span>
+                            <span class="about__info-name">Years<br> Experience</span>
+                        </div>
+
+                        <div>
+                            <span class="about__info-title">20+</span>
+                            <span class="about__info-name">Completed<br> Projects</span>
+                        </div>
+
+                        <div>
+                            <span class="about__info-title">5+</span>
+                            <span class="about__info-name">Happy<br> Clients</span>
+                        </div>
+                    </div>
+
+                    <div class="about__buttons">
+                        <a download="" href="assets/documents/YourName-CV.pdf" class="button button--primary">
+                            <i class="fas fa-download button__icon"></i>
+                            Download CV
+                        </a>
+                        <a href="contact.html" class="button button--ghost">
+                            <i class="fas fa-paper-plane button__icon"></i>
+                            Contact Me
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Timeline Section -->
+        <section class="timeline section" id="timeline">
+            <h2 class="section__title">My Journey</h2>
+            <span class="section__subtitle">Education & Experience</span>
+
+            <div class="timeline__container container">
+                <div class="timeline__wrapper">
+                    <!-- Education Timeline -->
+                    <div class="timeline__section">
+                        <h3 class="timeline__section-title">
+                            <i class="fas fa-graduation-cap"></i>
+                            Education
+                        </h3>
+
+                        <div class="timeline__item" data-aos="fade-up">
+                            <div class="timeline__marker"></div>
+                            <div class="timeline__content">
+                                <h4 class="timeline__title">Frontend Developer</h4>
+                                <span class="timeline__subtitle">Tech Solutions Inc. | 2022 - Present</span>
+                                <p class="timeline__description">
+                                    Develop and maintain responsive web applications using React, 
+                                    JavaScript, and modern CSS. Collaborate with design teams to 
+                                    implement pixel-perfect UI components.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="timeline__item" data-aos="fade-up">
+                            <div class="timeline__marker"></div>
+                            <div class="timeline__content">
+                                <h4 class="timeline__title">Junior Web Developer</h4>
+                                <span class="timeline__subtitle">StartUp Co. | 2021 - 2022</span>
+                                <p class="timeline__description">
+                                    Built landing pages and marketing websites. Gained experience 
+                                    with version control, testing, and agile development practices.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="timeline__item" data-aos="fade-up">
+                            <div class="timeline__marker"></div>
+                            <div class="timeline__content">
+                                <h4 class="timeline__title">Freelance Developer</h4>
+                                <span class="timeline__subtitle">Self-employed | 2020 - 2021</span>
+                                <p class="timeline__description">
+                                    Created custom websites for small businesses. Managed entire 
+                                    project lifecycle from client consultation to deployment.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Progress Section -->
+        <section class="skills-progress section" id="skills-progress">
+            <h2 class="section__title">Technical Skills</h2>
+            <span class="section__subtitle">My expertise levels</span>
+
+            <div class="skills-progress__container container grid">
+                <div class="skills-progress__content">
+                    <h3 class="skills-progress__title">Frontend Technologies</h3>
+                    
+                    <div class="skills-progress__data">
+                        <div class="skills-progress__titles">
+                            <h3 class="skills-progress__name">HTML5</h3>
+                            <span class="skills-progress__number">90%</span>
+                        </div>
+                        <div class="skills-progress__bar">
+                            <span class="skills-progress__percentage skills-progress__html"></span>
+                        </div>
+                    </div>
+
+                    <div class="skills-progress__data">
+                        <div class="skills-progress__titles">
+                            <h3 class="skills-progress__name">CSS3</h3>
+                            <span class="skills-progress__number">85%</span>
+                        </div>
+                        <div class="skills-progress__bar">
+                            <span class="skills-progress__percentage skills-progress__css"></span>
+                        </div>
+                    </div>
+
+                    <div class="skills-progress__data">
+                        <div class="skills-progress__titles">
+                            <h3 class="skills-progress__name">JavaScript</h3>
+                            <span class="skills-progress__number">80%</span>
+                        </div>
+                        <div class="skills-progress__bar">
+                            <span class="skills-progress__percentage skills-progress__js"></span>
+                        </div>
+                    </div>
+
+                    <div class="skills-progress__data">
+                        <div class="skills-progress__titles">
+                            <h3 class="skills-progress__name">React</h3>
+                            <span class="skills-progress__number">70%</span>
+                        </div>
+                        <div class="skills-progress__bar">
+                            <span class="skills-progress__percentage skills-progress__react"></span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skills-progress__content">
+                    <h3 class="skills-progress__title">Tools & Others</h3>
+                    
+                    <div class="skills-progress__data">
+                        <div class="skills-progress__titles">
+                            <h3 class="skills-progress__name">Git & GitHub</h3>
+                            <span class="skills-progress__number">85%</span>
+                        </div>
+                        <div class="skills-progress__bar">
+                            <span class="skills-progress__percentage skills-progress__git"></span>
+                        </div>
+                    </div>
+
+                    <div class="skills-progress__data">
+                        <div class="skills-progress__titles">
+                            <h3 class="skills-progress__name">Figma</h3>
+                            <span class="skills-progress__number">75%</span>
+                        </div>
+                        <div class="skills-progress__bar">
+                            <span class="skills-progress__percentage skills-progress__figma"></span>
+                        </div>
+                    </div>
+
+                    <div class="skills-progress__data">
+                        <div class="skills-progress__titles">
+                            <h3 class="skills-progress__name">WordPress</h3>
+                            <span class="skills-progress__number">80%</span>
+                        </div>
+                        <div class="skills-progress__bar">
+                            <span class="skills-progress__percentage skills-progress__wp"></span>
+                        </div>
+                    </div>
+
+                    <div class="skills-progress__data">
+                        <div class="skills-progress__titles">
+                            <h3 class="skills-progress__name">Node.js</h3>
+                            <span class="skills-progress__number">60%</span>
+                        </div>
+                        <div class="skills-progress__bar">
+                            <span class="skills-progress__percentage skills-progress__node"></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Values Section -->
+        <section class="values section" id="values">
+            <h2 class="section__title">My Values</h2>
+            <span class="section__subtitle">What drives me</span>
+
+            <div class="values__container container grid">
+                <div class="values__card">
+                    <i class="fas fa-lightbulb values__icon"></i>
+                    <h3 class="values__title">Innovation</h3>
+                    <p class="values__description">
+                        Always exploring new technologies and approaches to solve problems 
+                        in creative and efficient ways.
+                    </p>
+                </div>
+
+                <div class="values__card">
+                    <i class="fas fa-users values__icon"></i>
+                    <h3 class="values__title">Collaboration</h3>
+                    <p class="values__description">
+                        Believing in the power of teamwork and open communication to 
+                        achieve outstanding results.
+                    </p>
+                </div>
+
+                <div class="values__card">
+                    <i class="fas fa-star values__icon"></i>
+                    <h3 class="values__title">Quality</h3>
+                    <p class="values__description">
+                        Committed to writing clean, maintainable code and delivering 
+                        polished, user-friendly products.
+                    </p>
+                </div>
+
+                <div class="values__card">
+                    <i class="fas fa-book values__icon"></i>
+                    <h3 class="values__title">Learning</h3>
+                    <p class="values__description">
+                        Continuously improving skills and staying updated with industry 
+                        trends and best practices.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Fun Facts Section -->
+        <section class="fun-facts section" id="fun-facts">
+            <div class="fun-facts__container container">
+                <h2 class="section__title">Fun Facts About Me</h2>
+                <span class="section__subtitle">Beyond the code</span>
+
+                <div class="fun-facts__grid">
+                    <div class="fun-fact__item">
+                        <i class="fas fa-coffee"></i>
+                        <div>
+                            <h4>Coffee Lover</h4>
+                            <p>I consume approximately 4 cups of coffee per day</p>
+                        </div>
+                    </div>
+
+                    <div class="fun-fact__item">
+                        <i class="fas fa-gamepad"></i>
+                        <div>
+                            <h4>Gamer</h4>
+                            <p>Strategy games help me think through complex problems</p>
+                        </div>
+                    </div>
+
+                    <div class="fun-fact__item">
+                        <i class="fas fa-mountain"></i>
+                        <div>
+                            <h4>Hiker</h4>
+                            <p>Love exploring nature trails and mountain peaks</p>
+                        </div>
+                    </div>
+
+                    <div class="fun-fact__item">
+                        <i class="fas fa-camera"></i>
+                        <div>
+                            <h4>Photography</h4>
+                            <p>Capturing beautiful moments in my spare time</p>
+                        </div>
+                    </div>
+
+                    <div class="fun-fact__item">
+                        <i class="fas fa-music"></i>
+                        <div>
+                            <h4>Music Production</h4>
+                            <p>Creating electronic music as a creative outlet</p>
+                        </div>
+                    </div>
+
+                    <div class="fun-fact__item">
+                        <i class="fas fa-book-open"></i>
+                        <div>
+                            <h4>Tech Blogger</h4>
+                            <p>Writing tutorials and sharing knowledge with the community</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="cta section">
+            <div class="cta__container container">
+                <div class="cta__content">
+                    <h2 class="cta__title">Let's Work Together</h2>
+                    <p class="cta__description">
+                        Ready to bring your ideas to life? I'm available for freelance 
+                        projects and full-time opportunities.
+                    </p>
+                    <div class="cta__buttons">
+                        <a href="contact.html" class="button button--primary">
+                            <i class="fas fa-envelope button__icon"></i>
+                            Get In Touch
+                        </a>
+                        <a href="projects.html" class="button button--ghost">
+                            <i class="fas fa-folder-open button__icon"></i>
+                            View My Work
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer__bg">
+            <div class="footer__container container grid">
+                <div>
+                    <h1 class="footer__title">YourName</h1>
+                    <span class="footer__subtitle">Frontend Developer</span>
+                </div>
+
+                <ul class="footer__links">
+                    <li>
+                        <a href="about.html" class="footer__link">About</a>
+                    </li>
+                    <li>
+                        <a href="projects.html" class="footer__link">Projects</a>
+                    </li>
+                    <li>
+                        <a href="contact.html" class="footer__link">Contact</a>
+                    </li>
+                </ul>
+
+                <div class="footer__socials">
+                    <a href="https://linkedin.com" target="_blank" class="footer__social">
+                        <i class="fab fa-linkedin-in"></i>
+                    </a>
+                    <a href="https://github.com" target="_blank" class="footer__social">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="https://twitter.com" target="_blank" class="footer__social">
+                        <i class="fab fa-twitter"></i>
+                    </a>
+                </div>
+            </div>
+
+            <p class="footer__copy">&#169; 2024 YourName. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Scroll Up Button -->
+    <a href="#" class="scrollup" id="scroll-up">
+        <i class="fas fa-arrow-up scrollup__icon"></i>
+    </a>
+
+    <!-- JavaScript Files -->
+    <script src="js/main.js"></script>
+</body>
+</html>="timeline__marker"></div>
+                            <div class="timeline__content">
+                                <h4 class="timeline__title">Bachelor of Computer Science</h4>
+                                <span class="timeline__subtitle">University Name | 2018 - 2022</span>
+                                <p class="timeline__description">
+                                    Graduated with honors. Focused on web development, algorithms, 
+                                    and software engineering principles. Completed senior project 
+                                    on responsive web design.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="timeline__item" data-aos="fade-up">
+                            <div class="timeline__marker"></div>
+                            <div class="timeline__content">
+                                <h4 class="timeline__title">Web Development Bootcamp</h4>
+                                <span class="timeline__subtitle">CodeAcademy | 2021</span>
+                                <p class="timeline__description">
+                                    Intensive 6-month program covering full-stack development, 
+                                    modern JavaScript frameworks, and industry best practices.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Experience Timeline -->
+                    <div class="timeline__section">
+                        <h3 class="timeline__section-title">
+                            <i class="fas fa-briefcase"></i>
+                            Experience
+                        </h3>
+
+                        <div class="timeline__item" data-aos="fade-up">
+                            <div class

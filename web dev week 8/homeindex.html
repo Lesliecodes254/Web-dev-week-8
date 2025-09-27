@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Professional portfolio of a web developer showcasing projects, skills, and experience">
+    <meta name="keywords" content="web developer, portfolio, HTML, CSS, JavaScript, frontend">
+    <meta name="author" content="Your Name">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Your Name - Web Developer Portfolio">
+    <meta property="og:description" content="Experienced web developer specializing in modern frontend technologies">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://yourname.github.io/portfolio/">
+    
+    <title>Your Name - Web Developer Portfolio</title>
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/animations.css">
+    
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="assets/favicon.ico">
+</head>
+<body>
+    <!-- Header with Navigation -->
+    <header class="header" id="header">
+        <nav class="nav container">
+            <div class="nav__logo">
+                <a href="#home" class="nav__logo-link">
+                    <i class="fas fa-code"></i>
+                    <span>YourName</span>
+                </a>
+            </div>
+            
+            <!-- Navigation Menu -->
+            <div class="nav__menu" id="nav-menu">
+                <ul class="nav__list">
+                    <li class="nav__item">
+                        <a href="index.html" class="nav__link active">
+                            <i class="fas fa-home nav__icon"></i>
+                            <span>Home</span>
+                        </a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="about.html" class="nav__link">
+                            <i class="fas fa-user nav__icon"></i>
+                            <span>About</span>
+                        </a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="projects.html" class="nav__link">
+                            <i class="fas fa-briefcase nav__icon"></i>
+                            <span>Projects</span>
+                        </a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="contact.html" class="nav__link">
+                            <i class="fas fa-envelope nav__icon"></i>
+                            <span>Contact</span>
+                        </a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="blog.html" class="nav__link">
+                            <i class="fas fa-blog nav__icon"></i>
+                            <span>Blog</span>
+                        </a>
+                    </li>
+                </ul>
+                
+                <!-- Close button for mobile -->
+                <div class="nav__close" id="nav-close">
+                    <i class="fas fa-times"></i>
+                </div>
+            </div>
+            
+            <!-- Mobile menu toggle -->
+            <div class="nav__toggle" id="nav-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+            
+            <!-- Theme toggle -->
+            <div class="nav__theme" id="theme-toggle">
+                <i class="fas fa-moon"></i>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main">
+        <!-- Hero Section -->
+        <section class="hero section" id="home">
+            <div class="hero__container container grid">
+                <div class="hero__content">
+                    <div class="hero__social">
+                        <a href="https://linkedin.com" target="_blank" class="hero__social-link">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                        <a href="https://github.com" target="_blank" class="hero__social-link">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="https://twitter.com" target="_blank" class="hero__social-link">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                    </div>
+                    
+                    <div class="hero__img">
+                        <svg class="hero__blob" viewBox="0 0 200 187" xmlns="http://www.w3.org/2000/svg">
+                            <mask id="mask0">
+                                <path fill="#ffffff" d="M190.312,36.4879C206.582,62.1187 201.309,92.4936 185.591,114.383C169.873,136.273 143.71,149.677 117.547,163.081C91.3843,176.485 65.2218,189.889 38.4594,179.393C11.6969,168.898 -15.5675,134.502 -19.1233,96.8062C-22.679,59.1103 -2.52719,18.1144 26.4118,-5.17169C55.3508,-28.4578 93.1149,-34.0334 130.879,-39.609C168.643,-45.1846 206.407,-50.7602 190.137,-24.1294Z"/>
+                            </mask>
+                            <g mask="url(#mask0)">
+                                <path fill="currentColor" d="M190.312,36.4879C206.582,62.1187 201.309,92.4936 185.591,114.383C169.873,136.273 143.71,149.677 117.547,163.081C91.3843,176.485 65.2218,189.889 38.4594,179.393C11.6969,168.898 -15.5675,134.502 -19.1233,96.8062C-22.679,59.1103 -2.52719,18.1144 26.4118,-5.17169C55.3508,-28.4578 93.1149,-34.0334 130.879,-39.609C168.643,-45.1846 206.407,-50.7602 190.137,-24.1294Z"/>
+                                <image class="hero__blob-img" x="12" y="18" href="images/hero/profile-pic.jpg"/>
+                            </g>
+                        </svg>
+                    </div>
+                    
+                    <div class="hero__data">
+                        <h1 class="hero__title">Hi, I'm <span class="hero__name">Your Name</span></h1>
+                        <h2 class="hero__subtitle">
+                            <span class="typing-text" data-text='["Frontend Developer", "UI/UX Designer", "Problem Solver", "Code Enthusiast"]'></span>
+                        </h2>
+                        <p class="hero__description">
+                            Passionate web developer with expertise in modern technologies. 
+                            I create beautiful, responsive websites and web applications that provide 
+                            exceptional user experiences.
+                        </p>
+                        
+                        <div class="hero__buttons">
+                            <a href="contact.html" class="button button--primary">
+                                <i class="fas fa-paper-plane button__icon"></i>
+                                Get In Touch
+                            </a>
+                            <a href="about.html" class="button button--ghost">
+                                <i class="fas fa-user button__icon"></i>
+                                About Me
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="hero__scroll">
+                    <a href="#skills" class="hero__scroll-button button--flex">
+                        <i class="fas fa-mouse hero__scroll-mouse"></i>
+                        <span class="hero__scroll-name">Scroll down</span>
+                        <i class="fas fa-arrow-down hero__scroll-arrow"></i>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section class="skills section" id="skills">
+            <h2 class="section__title">Skills & Technologies</h2>
+            <span class="section__subtitle">My technical expertise</span>
+
+            <div class="skills__container container grid">
+                <div class="skills__content">
+                    <h3 class="skills__title">Frontend Development</h3>
+                    <div class="skills__box">
+                        <div class="skills__group">
+                            <div class="skills__data">
+                                <i class="fab fa-html5"></i>
+                                <div>
+                                    <h3 class="skills__name">HTML</h3>
+                                    <span class="skills__level">Advanced</span>
+                                </div>
+                            </div>
+                            <div class="skills__data">
+                                <i class="fab fa-css3-alt"></i>
+                                <div>
+                                    <h3 class="skills__name">CSS</h3>
+                                    <span class="skills__level">Advanced</span>
+                                </div>
+                            </div>
+                            <div class="skills__data">
+                                <i class="fab fa-js-square"></i>
+                                <div>
+                                    <h3 class="skills__name">JavaScript</h3>
+                                    <span class="skills__level">Intermediate</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="skills__group">
+                            <div class="skills__data">
+                                <i class="fab fa-react"></i>
+                                <div>
+                                    <h3 class="skills__name">React</h3>
+                                    <span class="skills__level">Intermediate</span>
+                                </div>
+                            </div>
+                            <div class="skills__data">
+                                <i class="fab fa-bootstrap"></i>
+                                <div>
+                                    <h3 class="skills__name">Bootstrap</h3>
+                                    <span class="skills__level">Advanced</span>
+                                </div>
+                            </div>
+                            <div class="skills__data">
+                                <i class="fab fa-git-alt"></i>
+                                <div>
+                                    <h3 class="skills__name">Git</h3>
+                                    <span class="skills__level">Intermediate</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skills__content">
+                    <h3 class="skills__title">Backend Development</h3>
+                    <div class="skills__box">
+                        <div class="skills__group">
+                            <div class="skills__data">
+                                <i class="fab fa-node-js"></i>
+                                <div>
+                                    <h3 class="skills__name">Node.js</h3>
+                                    <span class="skills__level">Basic</span>
+                                </div>
+                            </div>
+                            <div class="skills__data">
+                                <i class="fas fa-database"></i>
+                                <div>
+                                    <h3 class="skills__name">MongoDB</h3>
+                                    <span class="skills__level">Basic</span>
+                                </div>
+                            </div>
+                            <div class="skills__data">
+                                <i class="fab fa-python"></i>
+                                <div>
+                                    <h3 class="skills__name">Python</h3>
+                                    <span class="skills__level">Intermediate</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Projects Section -->
+        <section class="projects section" id="featured-projects">
+            <h2 class="section__title">Featured Projects</h2>
+            <span class="section__subtitle">My latest work</span>
+
+            <div class="projects__container container grid">
+                <article class="project__card">
+                    <img src="images/projects/project1.jpg" alt="E-commerce Website" class="project__img">
+                    <div class="project__modal" id="project-modal-1">
+                        <div class="project__modal-content">
+                            <h4 class="project__modal-title">E-commerce Platform</h4>
+                            <i class="fas fa-times project__modal-close"></i>
+                            <ul class="project__modal-list">
+                                <li class="project__modal-item">
+                                    <i class="fas fa-check-circle project__modal-icon"></i>
+                                    <p>Responsive design with mobile-first approach</p>
+                                </li>
+                                <li class="project__modal-item">
+                                    <i class="fas fa-check-circle project__modal-icon"></i>
+                                    <p>Shopping cart with local storage</p>
+                                </li>
+                                <li class="project__modal-item">
+                                    <i class="fas fa-check-circle project__modal-icon"></i>
+                                    <p>Product filtering and search functionality</p>
+                                </li>
+                                <li class="project__modal-item">
+                                    <i class="fas fa-check-circle project__modal-icon"></i>
+                                    <p>Integrated payment gateway simulation</p>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="project__content">
+                        <h3 class="project__title">E-commerce Platform</h3>
+                        <p class="project__description">
+                            Modern online shopping experience with cart functionality and responsive design.
+                        </p>
+                        <div class="project__buttons">
+                            <a href="projects.html" class="button button--small button--primary">
+                                <i class="fas fa-external-link-alt button__icon"></i>
+                                View Details
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project__card">
+                    <img src="images/projects/project2.jpg" alt="Weather App" class="project__img">
+                    <div class="project__content">
+                        <h3 class="project__title">Weather Dashboard</h3>
+                        <p class="project__description">
+                            Real-time weather application with location-based forecasts and interactive maps.
+                        </p>
+                        <div class="project__buttons">
+                            <a href="projects.html" class="button button--small button--primary">
+                                <i class="fas fa-external-link-alt button__icon"></i>
+                                View Details
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project__card">
+                    <img src="images/projects/project3.jpg" alt="Task Management App" class="project__img">
+                    <div class="project__content">
+                        <h3 class="project__title">Task Manager</h3>
+                        <p class="project__description">
+                            Productivity app with drag-and-drop functionality, categories, and progress tracking.
+                        </p>
+                        <div class="project__buttons">
+                            <a href="projects.html" class="button button--small button--primary">
+                                <i class="fas fa-external-link-alt button__icon"></i>
+                                View Details
+                            </a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+
+            <div class="projects__view-more">
+                <a href="projects.html" class="button button--primary">
+                    <i class="fas fa-folder-open button__icon"></i>
+                    View All Projects
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer__bg">
+            <div class="footer__container container grid">
+                <div>
+                    <h1 class="footer__title">YourName</h1>
+                    <span class="footer__subtitle">Frontend Developer</span>
+                </div>
+
+                <ul class="footer__links">
+                    <li>
+                        <a href="about.html" class="footer__link">About</a>
+                    </li>
+                    <li>
+                        <a href="projects.html" class="footer__link">Projects</a>
+                    </li>
+                    <li>
+                        <a href="contact.html" class="footer__link">Contact</a>
+                    </li>
+                </ul>
+
+                <div class="footer__socials">
+                    <a href="https://linkedin.com" target="_blank" class="footer__social">
+                        <i class="fab fa-linkedin-in"></i>
+                    </a>
+                    <a href="https://github.com" target="_blank" class="footer__social">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="https://twitter.com" target="_blank" class="footer__social">
+                        <i class="fab fa-twitter"></i>
+                    </a>
+                </div>
+            </div>
+
+            <p class="footer__copy">&#169; 2024 YourName. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Scroll Up Button -->
+    <a href="#" class="scrollup" id="scroll-up">
+        <i class="fas fa-arrow-up scrollup__icon"></i>
+    </a>
+
+    <!-- JavaScript Files -->
+    <script src="js/main.js"></script>
+</body>
+</html>
